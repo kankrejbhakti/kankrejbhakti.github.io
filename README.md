@@ -25,11 +25,12 @@ Search for `YOUR-USERNAME` in:
 
 If your repository is not called `bkt-cv`, also replace `bkt-cv` in those URLs and in the file names references above.
 
-### 2. The CV download
+### 2. The CV & Portfolio downloads
 
-The three “Download CV” links (header, hero, footer) point at `assets/bhakti-kankrej-cv.pdf`. To update the CV, replace that file and keep the filename — no HTML changes needed. The `download` attribute saves it as `Bhakti-Kankrej-CV.pdf`.
+- The three “Download CV” links (header, hero, footer) point at `assets/bhakti-kankrej-cv.pdf` and save as `Bhakti-Kankrej-CV.pdf`.
+- The “Portfolio PDF” / “Download Portfolio & CV” buttons (header, hero, footer) point at `assets/bhakti-kankrej-architecture-portfolio.pdf` (16-page A3 Architecture Portfolio + CV) and save as `Bhakti-Kankrej-Architecture-Portfolio-CV.pdf`.
 
-`CV -2026.pdf` in the project root is the untouched source file; it is not linked from the page.
+Replace either PDF in `assets/` using the same filename — no HTML changes needed.
 
 ## SEO checklist
 
@@ -51,7 +52,8 @@ The page includes an A4 print stylesheet. Cmd/Ctrl+P prints a clean, text-first 
 ## Files
 
 - `index.html` — the page
-- `assets/bhakti-kankrej-cv.pdf` — the downloadable CV
+- `assets/bhakti-kankrej-cv.pdf` — the CV, downloadable from the header, hero and footer
+- `assets/bhakti-kankrej-architecture-portfolio.pdf` — 16-page A3 Architecture Portfolio + CV PDF, downloadable from the header, hero and footer
 - `assets/portrait.jpg` — 860×1075 portrait, cropped from the source CV
 - `assets/og-image.png` — 1200×630 social preview
 - `assets/plan-typical.jpg` — typical floor plate drawing (Fig. 03)
@@ -61,4 +63,3 @@ The page includes an A4 print stylesheet. Cmd/Ctrl+P prints a clean, text-first 
 - `robots.txt`
 - `sitemap.xml`
 - `.nojekyll` — keeps GitHub Pages from running Jekyll
-- `CV -2026.pdf` — source CV PDF (not linked from the page)

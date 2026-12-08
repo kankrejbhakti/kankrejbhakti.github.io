@@ -258,6 +258,7 @@ ul{ padding: 0; list-style: none; }
 .nav a.nav-cv{
   gap: .4rem;
   color: var(--ink);
+  white-space: nowrap;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
@@ -384,6 +385,11 @@ ul{ padding: 0; list-style: none; }
   to{ opacity: 1; transform: translateY(0); }
 }
 
+.btn-group{
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+}
 .btn{
   display: inline-flex;
   align-items: center;
@@ -401,6 +407,9 @@ ul{ padding: 0; list-style: none; }
   letter-spacing: .005em;
   text-decoration: none;
   transition: background .22s var(--ease), color .22s var(--ease);
+}
+.btn--outline{
+  background: transparent;
 }
 .btn svg{
   width: 15px;
@@ -954,6 +963,7 @@ a.plate:focus-visible{ outline: 2px solid var(--ink); outline-offset: 2px; }
 }
 
 @media (max-width: 760px){
+  .nav{ gap: .85rem; }
   .nav a:not(.nav-cv){ display: none; }
   .hero-foot{
     grid-template-columns: 1fr;
@@ -990,6 +1000,7 @@ a.plate:focus-visible{ outline: 2px solid var(--ink); outline-offset: 2px; }
 @media (max-width: 520px){
   .name{ font-size: clamp(3.4rem, 18vw, 5rem); }
   .name .line--2{ padding-left: 7%; }
+  .btn-group{ width: 100%; }
   .btn{ width: 100%; }
   .hero-actions{ width: 100%; }
   .contact-mini{ text-align: left; }
@@ -1039,7 +1050,8 @@ a.plate:focus-visible{ outline: 2px solid var(--ink); outline-offset: 2px; }
   .hero-meta .meta-role{ font-size: 9pt; margin: 0; }
   .hero-meta .meta-detail{ display: none; }
   .hero-actions{ display: block; opacity: 1; animation: none; }
-  .btn{ display: none !important; }
+  .btn,
+  .btn-group{ display: none !important; }
   .contact-mini{ margin-top: 4pt; font-size: 8pt; line-height: 1.5; }
   .name{ font-size: 44pt; }
   .name .line > span{ animation: none; transform: none; }
@@ -1098,6 +1110,12 @@ a.plate:focus-visible{ outline: 2px solid var(--ink); outline-offset: 2px; }
           <path d="M8 2.2v10.4M3.6 8.4 8 12.8l4.4-4.4" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </a>
+      <a class="nav-cv" href="assets/bhakti-kankrej-architecture-portfolio.pdf" download="Bhakti-Kankrej-Architecture-Portfolio-CV.pdf">
+        Portfolio PDF
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 2.2v10.4M3.6 8.4 8 12.8l4.4-4.4" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
     </nav>
   </div>
 </header>
@@ -1128,13 +1146,21 @@ a.plate:focus-visible{ outline: 2px solid var(--ink); outline-offset: 2px; }
         </p>
 
         <div class="hero-actions">
-          <!-- CV download: the PDF lives in assets/; replace it in place when the CV is updated -->
-          <a class="btn" href="assets/bhakti-kankrej-cv.pdf" download="Bhakti-Kankrej-CV.pdf">
-            Download CV
-            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M8 2.2v10.4M3.6 8.4 8 12.8l4.4-4.4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
+          <!-- CV & Portfolio downloads: the PDFs live in assets/; replace them in place when updated -->
+          <div class="btn-group">
+            <a class="btn" href="assets/bhakti-kankrej-cv.pdf" download="Bhakti-Kankrej-CV.pdf">
+              Download CV
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 2.2v10.4M3.6 8.4 8 12.8l4.4-4.4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn--outline" href="assets/bhakti-kankrej-architecture-portfolio.pdf" download="Bhakti-Kankrej-Architecture-Portfolio-CV.pdf">
+              Download Portfolio &amp; CV
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 2.2v10.4M3.6 8.4 8 12.8l4.4-4.4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
           <p class="contact-mini">
             <a href="mailto:kankrejbhakti@gmail.com">kankrejbhakti@gmail.com</a><br>
             <a href="tel:+919156040768">+91 91560 40768</a>
@@ -1462,12 +1488,20 @@ a.plate:focus-visible{ outline: 2px solid var(--ink); outline-offset: 2px; }
     <div class="contact-grid">
       <div>
         <h2>Drawings that hold up on site.</h2>
-        <a class="btn" href="assets/bhakti-kankrej-cv.pdf" download="Bhakti-Kankrej-CV.pdf">
-          Download CV
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M8 2.2v10.4M3.6 8.4 8 12.8l4.4-4.4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
+        <div class="btn-group">
+          <a class="btn" href="assets/bhakti-kankrej-cv.pdf" download="Bhakti-Kankrej-CV.pdf">
+            Download CV
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 2.2v10.4M3.6 8.4 8 12.8l4.4-4.4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="btn btn--outline" href="assets/bhakti-kankrej-architecture-portfolio.pdf" download="Bhakti-Kankrej-Architecture-Portfolio-CV.pdf">
+            Download Portfolio &amp; CV
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 2.2v10.4M3.6 8.4 8 12.8l4.4-4.4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
       </div>
 
       <div class="contact-right">
