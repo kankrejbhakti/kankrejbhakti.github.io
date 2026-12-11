@@ -1,6 +1,6 @@
-# Bhakti Kankrej — CV site
+# Bhakti Kankrej — Portfolio & CV Site
 
-A single-page CV built as one `index.html`, with the portrait, social card, and downloadable PDF in `assets/`, plus the SEO files.
+A single-page architecture portfolio & CV site built in `index.html`, backed by optimized project assets in `assets/works/` and downloadable Portfolio + CV PDFs in `assets/`, plus SEO files.
 
 ## Publish on GitHub Pages
 
@@ -23,14 +23,14 @@ Search for `YOUR-USERNAME` in:
 - `sitemap.xml` — `<loc>`
 - `README.md` — the examples above
 
-If your repository is not called `bkt-cv`, also replace `bkt-cv` in those URLs and in the file names references above.
+If your repository is not called `bkt-cv`, also replace `bkt-cv` in those URLs and in the file name references above.
 
-### 2. The CV & Portfolio downloads
+### 2. The Portfolio & CV downloads
 
-- The three “Download CV” links (header, hero, footer) point at `assets/bhakti-kankrej-cv.pdf` and save as `Bhakti-Kankrej-CV.pdf`.
-- The “Portfolio PDF” / “Download Portfolio & CV” buttons (header, hero, footer) point at `assets/bhakti-kankrej-architecture-portfolio.pdf` (16-page A3 Architecture Portfolio + CV) and save as `Bhakti-Kankrej-Architecture-Portfolio-CV.pdf`.
+- **Primary CTA** (header, hero, footer): points at `assets/bhakti-kankrej-architecture-portfolio.pdf` (16-page A3 Architecture Portfolio + CV) and saves as `Bhakti-Kankrej-Architecture-Portfolio-CV.pdf`.
+- **Summary CV link** (hero, footer): points at `assets/bhakti-kankrej-cv.pdf` (1-page CV + Selected Works Index synced from Page 2 of the portfolio) and saves as `Bhakti-Kankrej-CV.pdf`.
 
-Replace either PDF in `assets/` using the same filename — no HTML changes needed.
+To update either PDF, replace the file in `assets/` using the same filename — no HTML changes needed.
 
 ## SEO checklist
 
@@ -45,21 +45,14 @@ Replace either PDF in `assets/` using the same filename — no HTML changes need
 
 GitHub project sites live at `https://<username>.github.io/<repo>/`. Google reads `robots.txt` only from the domain root, so `/bkt-cv/robots.txt` is not authoritative. The page-level `meta robots` and canonical still work; submit the sitemap directly in Search Console. With a custom domain or a `<username>.github.io` user site, the root `robots.txt` is used normally.
 
-## Print
-
-The page includes an A4 print stylesheet. Cmd/Ctrl+P prints a clean, text-first CV with the contact details on the first page. The figures, including the drawings section, are hidden in print.
-
 ## Files
 
-- `index.html` — the page
-- `assets/bhakti-kankrej-cv.pdf` — the CV, downloadable from the header, hero and footer
-- `assets/bhakti-kankrej-architecture-portfolio.pdf` — 16-page A3 Architecture Portfolio + CV PDF, downloadable from the header, hero and footer
-- `assets/portrait.jpg` — 860×1075 portrait, cropped from the source CV
-- `assets/og-image.png` — 1200×630 social preview
-- `assets/plan-typical.jpg` — typical floor plate drawing (Fig. 03)
-- `assets/unit-2bhk.jpg` — 2 BHK unit plan (Fig. 04)
-- `assets/unit-2-5bhk.jpg` — 2.5 BHK unit plan (Fig. 05)
-- `assets/unit-3bhk.jpg` — 3 BHK unit plan (Fig. 06)
+- `index.html` — single-page portfolio & CV with typology filter and multi-plate lightbox viewer (`Render` / `CAD GFC` / `Site` / `Built`)
+- `assets/bhakti-kankrej-architecture-portfolio.pdf` — 16-page A3 Architecture Portfolio + CV PDF
+- `assets/bhakti-kankrej-cv.pdf` — 1-page CV & Selected Works Index PDF (synced from Portfolio Page 2)
+- `assets/portrait.jpg` — `860×1075` portrait
+- `assets/og-image.png` — `1200×630` social preview
+- `assets/works/` — 20 optimized web JPEGs (`01`–`07` across renders, CAD/GFC sheets, site execution, and completed photos)
 - `robots.txt`
 - `sitemap.xml`
 - `.nojekyll` — keeps GitHub Pages from running Jekyll
